@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>CardPick Settings</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+      padding: 20px;
+      max-width: 500px;
+      margin: 0 auto;
+      background: #f5f5f5;
+    }
+    
+    h1 {
+      color: #4F46E5;
+      font-size: 24px;
+      margin-bottom: 8px;
+    }
+    
+    .subtitle {
+      color: #666;
+      margin-bottom: 24px;
+    }
+    
+    .warning {
+      background: #FEF3C7;
+      border: 1px solid #F59E0B;
+      border-radius: 8px;
+      padding: 12px;
+      margin-bottom: 20px;
+      font-size: 14px;
+      color: #92400E;
+    }
+    
+    .card-option {
+      background: white;
+      border-radius: 8px;
+      margin-bottom: 12px;
+      overflow: hidden;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+    
+    .card-header {
+      padding: 16px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      cursor: pointer;
+    }
+    
+    .card-header:hover {
+      background: #f9fafb;
+    }
+    
+    .card-header input[type="checkbox"] {
+      width: 20px;
+      height: 20px;
+      cursor: pointer;
+    }
+    
+    .card-header label {
+      cursor: pointer;
+      flex: 1;
+    }
+    
+    .card-name {
+      font-weight: 600;
+      display: block;
+      color: #111;
+    }
+    
+    .card-issuer {
+      font-size: 13px;
+      color: #666;
+    }
+    
+    .card-details {
+      padding: 0 16px 16px 48px;
+      border-top: 1px solid #eee;
+      background: #fafafa;
+    }
+    
+    .input-group {
+      margin-top: 12px;
+    }
+    
+    .input-group label {
+      display: block;
+      font-size: 12px;
+      font-weight: 500;
+      color: #555;
+      margin-bottom: 4px;
+    }
+    
+    .input-group input {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      font-size: 15px;
+      box-sizing: border-box;
+    }
+    
+    .input-group input:focus {
+      outline: none;
+      border-color: #4F46E5;
+      box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.1);
+    }
+    
+    .input-row {
+      display: flex;
+      gap: 12px;
+    }
+    
+    .input-row .input-group {
+      flex: 1;
+    }
+    
+    button {
+      background: #4F46E5;
+      color: white;
+      border: none;
+      padding: 14px 28px;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: 500;
+      cursor: pointer;
+      margin-top: 20px;
+      width: 100%;
+    }
+    
+    button:hover {
+      background: #4338CA;
+    }
+    
+    #status {
+      margin-top: 12px;
+      text-align: center;
+      color: #059669;
+      font-weight: 500;
+    }
+  </style>
+</head>
+<body>
+  <h1>💳 CardPick Settings</h1>
+  <p class="subtitle">Select your cards and enter their details for autofill.</p>
+  
+  <div class="warning">
+    ⚠️ Card details are stored locally on your device. Never share your extension data with others.
+  </div>
+  
+  <div id="card-list"></div>
+  
+  <button id="save-btn">Save Cards</button>
+  <div id="status"></div>
+  
+  <script src="options.js"></script>
+</body>
+</html>

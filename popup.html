@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>CardPick</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+      width: 320px;
+      padding: 16px;
+      margin: 0;
+    }
+    
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 16px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid #eee;
+    }
+    
+    .header h1 {
+      font-size: 18px;
+      margin: 0;
+      color: #4F46E5;
+    }
+    
+    .merchant {
+      font-size: 13px;
+      color: #666;
+      margin-bottom: 4px;
+    }
+    
+    .category {
+      display: inline-block;
+      background: #EEF2FF;
+      color: #4F46E5;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 4px 8px;
+      border-radius: 4px;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+    
+    .recommendation {
+      background: #f9fafb;
+      border-radius: 12px;
+      padding: 16px;
+      margin-bottom: 16px;
+    }
+    
+    .card-name {
+      font-size: 18px;
+      font-weight: 600;
+      color: #111;
+      margin-bottom: 4px;
+    }
+    
+    .reward-rate {
+      font-size: 14px;
+      color: #059669;
+      font-weight: 500;
+    }
+    
+    .autofill-btn {
+      width: 100%;
+      background: #4F46E5;
+      color: white;
+      border: none;
+      padding: 14px;
+      border-radius: 8px;
+      font-size: 15px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    
+    .autofill-btn:hover {
+      background: #4338CA;
+    }
+    
+    .autofill-btn:disabled {
+      background: #9CA3AF;
+      cursor: not-allowed;
+    }
+    
+    .no-checkout {
+      text-align: center;
+      color: #666;
+      padding: 20px 0;
+    }
+    
+    .no-checkout p {
+      margin: 8px 0;
+    }
+    
+    .settings-link {
+      display: block;
+      text-align: center;
+      margin-top: 16px;
+      color: #4F46E5;
+      text-decoration: none;
+      font-size: 13px;
+    }
+    
+    .settings-link:hover {
+      text-decoration: underline;
+    }
+    
+    .status {
+      text-align: center;
+      margin-top: 12px;
+      font-size: 13px;
+      color: #059669;
+    }
+    
+    .error {
+      color: #DC2626;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>💳 CardPick</h1>
+  </div>
+  
+  <div id="content">
+    <p>Loading...</p>
+  </div>
+  
+  <a href="#" id="settings-link" class="settings-link">Settings</a>
+  
+  <script src="popup.js"></script>
+</body>
+</html>
